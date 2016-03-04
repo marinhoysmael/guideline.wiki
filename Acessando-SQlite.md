@@ -21,4 +21,5 @@ Execute o comando sqlite3 para acessar o banco de dados
 _(para saber o nome do banco use o comando $ ls -l) _
  
 _**Use os comandos do sqlite para fazer operações no banco**_
+
 https://www.sqlite.org/cli.html
